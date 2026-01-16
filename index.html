@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Interactive Weather Dashboard</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <main class="app">
+        <section class="input-section">
+            <h1>Interactive Weather Dashboard</h1>
+
+            <div class="form-row">
+                <label>
+                    City
+                    <input id="city-input" type="text" placeholder="New Delhi" />
+                </label>
+
+                <label>
+                    Temperature
+                    <input id="temp-input" type="number" placeholder="25" />
+                </label>
+
+                <label>
+                    Condition
+                    <input id="condition-input" type="text" placeholder="Sunny" />
+                </label>
+            </div>
+
+            <div class="actions-row">
+                <button id="add-city-btn">Add City</button>
+                <button id="toggle-unit-btn">Switch to °F</button>
+                <button id="clear-all-btn">Clear All</button>
+            </div>
+        </section>
+
+        <section class="list-section">
+            <h2>Cities Weather Overview</h2>
+            <ul id="weather-list"></ul>
+        </section>
+    </main>
+
+    <!-- IMPORTANT: type="module" and correct path -->
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>
